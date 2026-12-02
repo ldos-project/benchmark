@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796246758780,
+  "lastUpdate": 1796246759391,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ext2_seq_write_bw": [
@@ -7415,6 +7415,46 @@ window.BENCHMARK_DATA = {
           {
             "name": "Average direct I/O file write bandwidth on Asterinas",
             "value": "1343.060832",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
+      }
+    ],
+    "virtiofs_seq_write_bw": [
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
+          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
+          "timestamp": "2026-12-02T05:29:38Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
+        },
+        "date": 1796246759389,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average buffered I/O file write bandwidth on Linux",
+            "value": "2647.869489",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average buffered I/O file write bandwidth on Asterinas",
+            "value": "1402.658851",
             "unit": "MB/s",
             "extra": "aster_result"
           }
