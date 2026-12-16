@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797391628712,
+  "lastUpdate": 1797391629194,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ext2_seq_write_bw": [
@@ -3882,6 +3882,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gaurav Vipat",
+            "username": "gvipat",
+            "email": "37859950+gvipat@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "a18f737de4bce92cfbe48fb5caaeb49c7fce76eb",
+          "message": "Fix benchmark timeout (#391)\n\nAdd a timeout to the benchmark\n[action.yml](.github/actions/benchmark/action.yml) to match\n`timeout-minutes` in\n[benchmark_x86.yml](.github/workflows/benchmark_x86.yml) which `act`\ndoes not enforce.\n\nUpdate the benchmark scripts to rebuild disk and initramfs images\nnightly, and delete failed job's containers.",
+          "timestamp": "2026-12-15T22:59:36Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/a18f737de4bce92cfbe48fb5caaeb49c7fce76eb"
+        },
+        "date": 1797391629185,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "1942.995527",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "1780.745807",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-235637"
       }
     ],
     "ext2_seq_read_bw_direct": [
