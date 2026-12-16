@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797321697822,
+  "lastUpdate": 1797391624910,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ext2_seq_write_bw": [
@@ -3761,6 +3761,238 @@ window.BENCHMARK_DATA = {
           {
             "name": "Average buffered I/O file read bandwidth on Asterinas",
             "value": "13147.627443",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
+      }
+    ],
+    "ext2_seq_write_bw_direct": [
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
+          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
+          "timestamp": "2026-12-02T05:29:38Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
+        },
+        "date": 1796246762046,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "843.859566",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "1340.010353",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797302557197,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "1665.652731",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "1485.719589",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797321695912,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "849.525452",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "1629.860982",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
+      }
+    ],
+    "ext2_seq_read_bw_direct": [
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
+          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
+          "timestamp": "2026-12-02T05:29:38Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
+        },
+        "date": 1796246763681,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential reads (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file read bandwidth on Linux",
+            "value": "4655.714768",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file read bandwidth on Asterinas",
+            "value": "5500.418175",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797302558489,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential reads (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file read bandwidth on Linux",
+            "value": "4703.623727",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file read bandwidth on Asterinas",
+            "value": "5474.266952",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797321697364,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ext2] The bandwidth of sequential reads (direct I/O, w/t IOMMU)",
+        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file read bandwidth on Linux",
+            "value": "4185.212936",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file read bandwidth on Asterinas",
+            "value": "5306.894924",
             "unit": "MB/s",
             "extra": "aster_result"
           }
@@ -7724,470 +7956,6 @@ window.BENCHMARK_DATA = {
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
       }
     ],
-    "virtiofs_seq_write_bw_direct": [
-      {
-        "commit": {
-          "author": {
-            "name": "Aanya",
-            "username": "aanyas72",
-            "email": "85363702+aanyas72@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
-          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
-          "timestamp": "2026-12-02T05:29:38Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
-        },
-        "date": 1796246758778,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file write bandwidth on Linux",
-            "value": "5598.059218",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file write bandwidth on Asterinas",
-            "value": "1343.060832",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797302554398,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file write bandwidth on Linux",
-            "value": "5798.985179",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file write bandwidth on Asterinas",
-            "value": "1164.963453",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797321692725,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file write bandwidth on Linux",
-            "value": "2637.349",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file write bandwidth on Asterinas",
-            "value": "822.467443",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
-      }
-    ],
-    "virtiofs_seq_write_bw": [
-      {
-        "commit": {
-          "author": {
-            "name": "Aanya",
-            "username": "aanyas72",
-            "email": "85363702+aanyas72@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
-          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
-          "timestamp": "2026-12-02T05:29:38Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
-        },
-        "date": 1796246759389,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average buffered I/O file write bandwidth on Linux",
-            "value": "2647.869489",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average buffered I/O file write bandwidth on Asterinas",
-            "value": "1402.658851",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797302554802,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average buffered I/O file write bandwidth on Linux",
-            "value": "2014.90461",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average buffered I/O file write bandwidth on Asterinas",
-            "value": "1359.309409",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797321693447,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average buffered I/O file write bandwidth on Linux",
-            "value": "1827.911474",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average buffered I/O file write bandwidth on Asterinas",
-            "value": "995.859594",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
-      }
-    ],
-    "virtiofs_seq_read_bw_direct": [
-      {
-        "commit": {
-          "author": {
-            "name": "Aanya",
-            "username": "aanyas72",
-            "email": "85363702+aanyas72@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
-          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
-          "timestamp": "2026-12-02T05:29:38Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
-        },
-        "date": 1796246759937,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "8942.323991",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "7778.500155",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797302555567,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "8816.5905",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "7618.856055",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797321694169,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "8693.048511",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "7328.057381",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
-      }
-    ],
-    "virtiofs_seq_read_bw": [
-      {
-        "commit": {
-          "author": {
-            "name": "Aanya",
-            "username": "aanyas72",
-            "email": "85363702+aanyas72@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
-          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
-          "timestamp": "2026-12-02T05:29:38Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
-        },
-        "date": 1796246760434,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average buffered I/O file read bandwidth on Linux",
-            "value": "12243.879312",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average buffered I/O file read bandwidth on Asterinas",
-            "value": "13460.750077",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797302555927,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average buffered I/O file read bandwidth on Linux",
-            "value": "12374.025175",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average buffered I/O file read bandwidth on Asterinas",
-            "value": "13317.159515",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797321694627,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average buffered I/O file read bandwidth on Linux",
-            "value": "12201.422894",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average buffered I/O file read bandwidth on Asterinas",
-            "value": "13184.694234",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
-      }
-    ],
     "ext2_seq_write_bw_direct_no_iommu": [
       {
         "commit": {
@@ -8297,122 +8065,6 @@ window.BENCHMARK_DATA = {
           {
             "name": "Average direct I/O file write bandwidth on Asterinas",
             "value": "1990.719789",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
-      }
-    ],
-    "ext2_seq_write_bw_direct": [
-      {
-        "commit": {
-          "author": {
-            "name": "Aanya",
-            "username": "aanyas72",
-            "email": "85363702+aanyas72@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
-          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
-          "timestamp": "2026-12-02T05:29:38Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
-        },
-        "date": 1796246762046,
-        "tool": "customBiggerIsBetter",
-        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
-        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file write bandwidth on Linux",
-            "value": "843.859566",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file write bandwidth on Asterinas",
-            "value": "1340.010353",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797302557197,
-        "tool": "customBiggerIsBetter",
-        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
-        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file write bandwidth on Linux",
-            "value": "1665.652731",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file write bandwidth on Asterinas",
-            "value": "1485.719589",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
-          "message": "Update timeout stdin",
-          "timestamp": "2026-12-14T23:35:43Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
-        },
-        "date": 1797321695912,
-        "tool": "customBiggerIsBetter",
-        "title": "[Ext2] The bandwidth of sequential writes (direct I/O, w/t IOMMU)",
-        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
-        "display": false,
-        "benches": [
-          {
-            "name": "Average direct I/O file write bandwidth on Linux",
-            "value": "849.525452",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file write bandwidth on Asterinas",
-            "value": "1629.860982",
             "unit": "MB/s",
             "extra": "aster_result"
           }
@@ -8536,7 +8188,7 @@ window.BENCHMARK_DATA = {
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
       }
     ],
-    "ext2_seq_read_bw_direct": [
+    "virtiofs_seq_write_bw": [
       {
         "commit": {
           "author": {
@@ -8554,21 +8206,21 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-12-02T05:29:38Z",
           "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
         },
-        "date": 1796246763681,
+        "date": 1796246759389,
         "tool": "customBiggerIsBetter",
-        "title": "[Ext2] The bandwidth of sequential reads (direct I/O, w/t IOMMU)",
-        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
         "display": false,
         "benches": [
           {
-            "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "4655.714768",
+            "name": "Average buffered I/O file write bandwidth on Linux",
+            "value": "2647.869489",
             "unit": "MB/s",
             "extra": "linux_result"
           },
           {
-            "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "5500.418175",
+            "name": "Average buffered I/O file write bandwidth on Asterinas",
+            "value": "1402.658851",
             "unit": "MB/s",
             "extra": "aster_result"
           }
@@ -8592,21 +8244,21 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-12-14T23:35:43Z",
           "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
         },
-        "date": 1797302558489,
+        "date": 1797302554802,
         "tool": "customBiggerIsBetter",
-        "title": "[Ext2] The bandwidth of sequential reads (direct I/O, w/t IOMMU)",
-        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
         "display": false,
         "benches": [
           {
-            "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "4703.623727",
+            "name": "Average buffered I/O file write bandwidth on Linux",
+            "value": "2014.90461",
             "unit": "MB/s",
             "extra": "linux_result"
           },
           {
-            "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "5474.266952",
+            "name": "Average buffered I/O file write bandwidth on Asterinas",
+            "value": "1359.309409",
             "unit": "MB/s",
             "extra": "aster_result"
           }
@@ -8630,21 +8282,407 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-12-14T23:35:43Z",
           "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
         },
-        "date": 1797321697364,
+        "date": 1797321693447,
         "tool": "customBiggerIsBetter",
-        "title": "[Ext2] The bandwidth of sequential reads (direct I/O, w/t IOMMU)",
-        "description": "fio -filename=/ext2/fio-test -size=1G -bs=1M -direct=1",
+        "title": "[virtio-fs] The bandwidth of sequential writes (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average buffered I/O file write bandwidth on Linux",
+            "value": "1827.911474",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average buffered I/O file write bandwidth on Asterinas",
+            "value": "995.859594",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
+      }
+    ],
+    "virtiofs_seq_read_bw": [
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
+          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
+          "timestamp": "2026-12-02T05:29:38Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
+        },
+        "date": 1796246760434,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average buffered I/O file read bandwidth on Linux",
+            "value": "12243.879312",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average buffered I/O file read bandwidth on Asterinas",
+            "value": "13460.750077",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797302555927,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average buffered I/O file read bandwidth on Linux",
+            "value": "12374.025175",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average buffered I/O file read bandwidth on Asterinas",
+            "value": "13317.159515",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797321694627,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average buffered I/O file read bandwidth on Linux",
+            "value": "12201.422894",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average buffered I/O file read bandwidth on Asterinas",
+            "value": "13184.694234",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
+      }
+    ],
+    "virtiofs_seq_write_bw_direct": [
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
+          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
+          "timestamp": "2026-12-02T05:29:38Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
+        },
+        "date": 1796246758778,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "5598.059218",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "1343.060832",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797302554398,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "5798.985179",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "1164.963453",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797321692725,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "2637.349",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "822.467443",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-050001"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gaurav Vipat",
+            "username": "gvipat",
+            "email": "37859950+gvipat@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "a18f737de4bce92cfbe48fb5caaeb49c7fce76eb",
+          "message": "Fix benchmark timeout (#391)\n\nAdd a timeout to the benchmark\n[action.yml](.github/actions/benchmark/action.yml) to match\n`timeout-minutes` in\n[benchmark_x86.yml](.github/workflows/benchmark_x86.yml) which `act`\ndoes not enforce.\n\nUpdate the benchmark scripts to rebuild disk and initramfs images\nnightly, and delete failed job's containers.",
+          "timestamp": "2026-12-15T22:59:36Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/a18f737de4bce92cfbe48fb5caaeb49c7fce76eb"
+        },
+        "date": 1797391624901,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential writes (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average direct I/O file write bandwidth on Linux",
+            "value": "2181.58157",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file write bandwidth on Asterinas",
+            "value": "3563.581593",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-235637"
+      }
+    ],
+    "virtiofs_seq_read_bw_direct": [
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce",
+          "message": "Merge upstream commits from 2026-11-12 to 2026-11-18 into main (#374)",
+          "timestamp": "2026-12-02T05:29:38Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/2a3c7413cdbf41553c0a3d6a100e1a9eae5d56ce"
+        },
+        "date": 1796246759937,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
         "display": false,
         "benches": [
           {
             "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "4185.212936",
+            "value": "8942.323991",
             "unit": "MB/s",
             "extra": "linux_result"
           },
           {
             "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "5306.894924",
+            "value": "7778.500155",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261202-080421"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797302555567,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file read bandwidth on Linux",
+            "value": "8816.5905",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file read bandwidth on Asterinas",
+            "value": "7618.856055",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261214-234006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "committer": {
+            "name": "gvipat",
+            "username": "gvipat",
+            "email": "gaurav.vipat@gmail.com"
+          },
+          "id": "c759236bfbf7060a79901b6f96cf3cbe3d55a7f4",
+          "message": "Update timeout stdin",
+          "timestamp": "2026-12-14T23:35:43Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/c759236bfbf7060a79901b6f96cf3cbe3d55a7f4"
+        },
+        "date": 1797321694169,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": false,
+        "benches": [
+          {
+            "name": "Average direct I/O file read bandwidth on Linux",
+            "value": "8693.048511",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file read bandwidth on Asterinas",
+            "value": "7328.057381",
             "unit": "MB/s",
             "extra": "aster_result"
           }
