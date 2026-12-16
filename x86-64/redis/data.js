@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797391591145,
+  "lastUpdate": 1797409460903,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ping_inline_100k_conc20_rps": [
@@ -9776,6 +9776,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261215-235637"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Gaurav Vipat",
+            "username": "gvipat",
+            "email": "37859950+gvipat@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "a18f737de4bce92cfbe48fb5caaeb49c7fce76eb",
+          "message": "Fix benchmark timeout (#391)\n\nAdd a timeout to the benchmark\n[action.yml](.github/actions/benchmark/action.yml) to match\n`timeout-minutes` in\n[benchmark_x86.yml](.github/workflows/benchmark_x86.yml) which `act`\ndoes not enforce.\n\nUpdate the benchmark scripts to rebuild disk and initramfs images\nnightly, and delete failed job's containers.",
+          "timestamp": "2026-12-15T22:59:36Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/a18f737de4bce92cfbe48fb5caaeb49c7fce76eb"
+        },
+        "date": 1797409460894,
+        "tool": "customBiggerIsBetter",
+        "title": "YCSB Redis throughput under allocator stress (virtio-net, 16 threads, 4096-byte fields)",
+        "description": "ycsb run redis -p redis.host=<guest_ip> -p redis.port=6379 -P ./workloads/workloada -p operationcount=4096 -p recordcount=4096 -p workload=site.ycsb.workloads.CoreWorkload -p readproportion=0.05 -p updateproportion=0.00 -p scanproportion=0.00 -p insertproportion=0.00 -p readmodifywriteproportion=0.00 -p deleteproportion=0.95 -p threadcount=16 -p fieldcount=1 -p fieldlength=4096 -p minfieldlength=4096 -p fieldlengthdistribution=uniform (run 4096 times; result taken from final iteration)",
+        "display": true,
+        "benches": [
+          {
+            "name": "Throughput (ops/sec) of YCSB Redis (delete-heavy, 4096-byte fields) on Guest Linux",
+            "value": "8308.316430020284",
+            "unit": "operations per second",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Throughput (ops/sec) of YCSB Redis (delete-heavy, 4096-byte fields) on Guest Asterinas",
+            "value": "3117.1993911719937",
+            "unit": "operations per second",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261216-050006"
       }
     ]
   }
