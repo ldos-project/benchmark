@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797496060667,
+  "lastUpdate": 1797496061183,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "boot_lat": [
@@ -308,6 +308,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261216-050006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arthur Peters",
+            "username": "arthurp",
+            "email": "amp@cs.utexas.edu"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "b2713914ecc6f769553a6844f4da63286ed99066",
+          "message": "Export OQueue and Element metadata at build time (#380)\n\nThis exports OQueue and Element metadata during macro expansion. It has tools to capture this into a big file representing the whole systems set of metadata.\n\nHere is an example of the output:\nhttps://gist.github.com/arthurp/0565ee61bdf43bfc380943f27105036b\n\n\n## Unavoidable limitation\n\nRust macros are syntactic, so it's not possible to determine the actual type referenced by an identifier in the macro. This means that the names may not match between the OQueue definition and the type definition.\n\n## Motivation\n\nPolicy evolution requires information about the available OQueues and this will provide better information than just providing the source code.",
+          "timestamp": "2026-12-16T21:50:16Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/b2713914ecc6f769553a6844f4da63286ed99066"
+        },
+        "date": 1797496061180,
+        "tool": "customSmallerIsBetter",
+        "title": "[Boot] Boot latency (~100MB pad)",
+        "description": "Boot latency with a ~100MB-padded initramfs (measured via /proc/uptime)",
+        "display": true,
+        "benches": [
+          {
+            "name": "Boot latency (~100MB pad) on Linux",
+            "value": "1.05",
+            "unit": "sec",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Boot latency (~100MB pad) on Asterinas",
+            "value": "0.97",
+            "unit": "sec",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261217-050006"
       }
     ],
     "boot_lat_500MB": [
