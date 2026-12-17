@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797496012467,
+  "lastUpdate": 1797496012998,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ping_inline_100k_conc20_rps": [
@@ -3994,6 +3994,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261216-050006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arthur Peters",
+            "username": "arthurp",
+            "email": "amp@cs.utexas.edu"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "b2713914ecc6f769553a6844f4da63286ed99066",
+          "message": "Export OQueue and Element metadata at build time (#380)\n\nThis exports OQueue and Element metadata during macro expansion. It has tools to capture this into a big file representing the whole systems set of metadata.\n\nHere is an example of the output:\nhttps://gist.github.com/arthurp/0565ee61bdf43bfc380943f27105036b\n\n\n## Unavoidable limitation\n\nRust macros are syntactic, so it's not possible to determine the actual type referenced by an identifier in the macro. This means that the names may not match between the OQueue definition and the type definition.\n\n## Motivation\n\nPolicy evolution requires information about the available OQueues and this will provide better information than just providing the source code.",
+          "timestamp": "2026-12-16T21:50:16Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/b2713914ecc6f769553a6844f4da63286ed99066"
+        },
+        "date": 1797496012990,
+        "tool": "customBiggerIsBetter",
+        "title": "Redis PING MBULK performance (virtio-net, 20 concurrency, 100K requests)",
+        "description": "redis-benchmark -n 100000 -c 20 -t ping_mbulk",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average RPS of PING_MBULK over virtio-net between Host Linux and Guest Linux",
+            "value": "101729.40",
+            "unit": "request per second",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average RPS of PING_MBULK over virtio-net between Host Linux and Guest Asterinas",
+            "value": "120772.95",
+            "unit": "request per second",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261217-050006"
       }
     ],
     "get_100k_conc20_rps": [
