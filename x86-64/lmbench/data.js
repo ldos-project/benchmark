@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797582415178,
+  "lastUpdate": 1797582415794,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "mem_pagefault_lat": [
@@ -52490,6 +52490,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261217-050006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "b077d3874c35788e1faceb6ccee1031b7859cb99",
+          "message": "Merge upstream commits 019cad00b..419483529 (#394)\n\nAutomated nightly merge of\n[asterinas/asterinas](https://github.com/asterinas/asterinas) `main`\n(`019cad00b..419483529`).\n\nThe merge was conflict-free after rewriting Docker image refs with\n`tools/merge-tool/resolve_image_conflicts.py`.\n\n<details><summary>Upstream commits (1)</summary>\n\n- 419483529 Refactor component name length validation into `DirDentry`\n\n</details>\n\n<details><summary>Image ref rewrites</summary>\n\n```\nldos image version (from HEAD): 0.19.0-ldos-20261214\n\nChanged 0 file(s):\n\nFiles with conflicts remaining (0):\n\nStaged 0 conflict-free file(s):\n```\n</details>",
+          "timestamp": "2026-12-18T00:14:47Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/b077d3874c35788e1faceb6ccee1031b7859cb99"
+        },
+        "date": 1797582415775,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ramfs] The bandwidth of copying data between files",
+        "description": "lmdd",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average file copy bandwidth on Linux",
+            "value": "1185.1141",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average file copy bandwidth on Asterinas",
+            "value": "1282.8150",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261218-050006"
       }
     ],
     "ramfs_create_delete_files_10k_ops": [
