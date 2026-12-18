@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797496052041,
+  "lastUpdate": 1797582428491,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "group8_smp1": [
@@ -2054,6 +2054,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261217-050006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "b077d3874c35788e1faceb6ccee1031b7859cb99",
+          "message": "Merge upstream commits 019cad00b..419483529 (#394)\n\nAutomated nightly merge of\n[asterinas/asterinas](https://github.com/asterinas/asterinas) `main`\n(`019cad00b..419483529`).\n\nThe merge was conflict-free after rewriting Docker image refs with\n`tools/merge-tool/resolve_image_conflicts.py`.\n\n<details><summary>Upstream commits (1)</summary>\n\n- 419483529 Refactor component name length validation into `DirDentry`\n\n</details>\n\n<details><summary>Image ref rewrites</summary>\n\n```\nldos image version (from HEAD): 0.19.0-ldos-20261214\n\nChanged 0 file(s):\n\nFiles with conflicts remaining (0):\n\nStaged 0 conflict-free file(s):\n```\n</details>",
+          "timestamp": "2026-12-18T00:14:47Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/b077d3874c35788e1faceb6ccee1031b7859cb99"
+        },
+        "date": 1797582428489,
+        "tool": "customSmallerIsBetter",
+        "title": "[Scheduler] Turnaround time of 8 groups using 1 CPU",
+        "description": "hackbench -g 8 -l 1000 -p -T",
+        "display": false,
+        "benches": [
+          {
+            "name": "Turnaround time of hackbench on Linux",
+            "value": "1.195",
+            "unit": "sec",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Turnaround time of hackbench on Asterinas",
+            "value": "1.463",
+            "unit": "sec",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261218-050006"
       }
     ]
   }
