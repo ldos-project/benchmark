@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797756287015,
+  "lastUpdate": 1797756287438,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ramfs_benchmarks_vacuum": [
@@ -6466,6 +6466,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261219-050006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "b077d3874c35788e1faceb6ccee1031b7859cb99",
+          "message": "Merge upstream commits 019cad00b..419483529 (#394)\n\nAutomated nightly merge of\n[asterinas/asterinas](https://github.com/asterinas/asterinas) `main`\n(`019cad00b..419483529`).\n\nThe merge was conflict-free after rewriting Docker image refs with\n`tools/merge-tool/resolve_image_conflicts.py`.\n\n<details><summary>Upstream commits (1)</summary>\n\n- 419483529 Refactor component name length validation into `DirDentry`\n\n</details>\n\n<details><summary>Image ref rewrites</summary>\n\n```\nldos image version (from HEAD): 0.19.0-ldos-20261214\n\nChanged 0 file(s):\n\nFiles with conflicts remaining (0):\n\nStaged 0 conflict-free file(s):\n```\n</details>",
+          "timestamp": "2026-12-18T00:14:47Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/b077d3874c35788e1faceb6ccee1031b7859cb99"
+        },
+        "date": 1797756287407,
+        "tool": "customSmallerIsBetter",
+        "title": "[Ramfs] The updates-big-one result of sqlite speedtest",
+        "description": "sqlite-speed-test: One big UPDATE of the whole 50000-row table",
+        "display": false,
+        "benches": [
+          {
+            "name": "The speed of updates-big-one on Linux (Ramfs)",
+            "value": "0.086",
+            "unit": "second",
+            "extra": "linux_result"
+          },
+          {
+            "name": "The speed of updates-big-one on Asterinas (Ramfs)",
+            "value": "0.086",
+            "unit": "second",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261220-050005"
       }
     ],
     "ramfs_benchmarks_updates_between": [
