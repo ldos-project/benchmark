@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797756286183,
+  "lastUpdate": 1797842045722,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "cpu_lat": [
@@ -4336,6 +4336,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261220-050005"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "1b7fb0aa45f9fbaefd195165050de82cc2a331ef",
+          "message": "Add nightly upstream sync dry-run workflow (#372)",
+          "timestamp": "2026-12-21T02:16:13Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/1b7fb0aa45f9fbaefd195165050de82cc2a331ef"
+        },
+        "date": 1797842045718,
+        "tool": "customSmallerIsBetter",
+        "title": "[Threads] Threads performance",
+        "description": "sysbench threads",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average Execution Time per Thread on Linux",
+            "value": "9.13",
+            "unit": "ms",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average Execution Time per Thread on Asterinas",
+            "value": "3.33",
+            "unit": "ms",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261221-050006"
       }
     ]
   }
