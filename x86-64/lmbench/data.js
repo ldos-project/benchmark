@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797842079811,
+  "lastUpdate": 1797842080402,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "mem_pagefault_lat": [
@@ -63898,6 +63898,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261220-050005"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "1b7fb0aa45f9fbaefd195165050de82cc2a331ef",
+          "message": "Add nightly upstream sync dry-run workflow (#372)",
+          "timestamp": "2026-12-21T02:16:13Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/1b7fb0aa45f9fbaefd195165050de82cc2a331ef"
+        },
+        "date": 1797842080377,
+        "tool": "customBiggerIsBetter",
+        "title": "[TCP sockets] The bandwidth (loopback, 4KB message)",
+        "description": "bw_tcp -l",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average TCP bandwidth on Linux",
+            "value": "4595.61",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average TCP bandwidth on Asterinas",
+            "value": "3516.02",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261221-050006"
       }
     ],
     "tcp_loopback_bw_64k": [
