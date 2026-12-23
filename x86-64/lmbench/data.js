@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798014542844,
+  "lastUpdate": 1798014543466,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "mem_pagefault_lat": [
@@ -85690,6 +85690,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261222-050005"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "1b7fb0aa45f9fbaefd195165050de82cc2a331ef",
+          "message": "Add nightly upstream sync dry-run workflow (#372)",
+          "timestamp": "2026-12-21T02:16:13Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/1b7fb0aa45f9fbaefd195165050de82cc2a331ef"
+        },
+        "date": 1798014543405,
+        "tool": "customSmallerIsBetter",
+        "title": "[TCP sockets] The latency of write+read (virtio-net, 1B message)",
+        "description": "lat_tcp_virtio",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average TCP latency over virtio-net on Linux",
+            "value": "18.1262",
+            "unit": "µs",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average TCP latency over virtio-net on Asterinas",
+            "value": "16.5397",
+            "unit": "µs",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261223-050005"
       }
     ],
     "udp_virtio_lat": [
