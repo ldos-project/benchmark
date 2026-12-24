@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798100748421,
+  "lastUpdate": 1798100748895,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "t8_conc32_window10k": [
@@ -4579,44 +4579,6 @@ window.BENCHMARK_DATA = {
             "username": "gvipat",
             "email": "gaurav.vipat@gmail.com"
           },
-          "id": "f770cea880ee31088966b1de784b499aecb89fa1",
-          "message": "Fix act dependency fetch",
-          "timestamp": "2026-09-19T16:44:21Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/f770cea880ee31088966b1de784b499aecb89fa1"
-        },
-        "date": 1790019791219,
-        "tool": "customBiggerIsBetter",
-        "title": "Memaslap 10% SET and 90% GET throughput (virtio-net, 16 client threads, 64 concurrency, 10k window)",
-        "description": "memaslap -t 30s -T 16 -c 64 -w 10k -S 1s",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average OPS of SET and GET over virtio-net between Host Linux and Guest Linux",
-            "value": "2260015",
-            "unit": "operations per second",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average OPS of SET and GET over virtio-net between Host Linux and Guest Asterinas",
-            "value": "3320753",
-            "unit": "operations per second",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20260919-165421"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
           "id": "aeed5593251eb91a77540dc96a9992bc16698723",
           "message": "Add clean workspace function and tarball delete.",
           "timestamp": "2026-09-21T21:34:27Z",
@@ -6846,6 +6808,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261223-050005"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "1b7fb0aa45f9fbaefd195165050de82cc2a331ef",
+          "message": "Add nightly upstream sync dry-run workflow (#372)",
+          "timestamp": "2026-12-21T02:16:13Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/1b7fb0aa45f9fbaefd195165050de82cc2a331ef"
+        },
+        "date": 1798100748888,
+        "tool": "customBiggerIsBetter",
+        "title": "Memaslap 10% SET and 90% GET throughput (virtio-net, 16 client threads, 64 concurrency, 10k window)",
+        "description": "memaslap -t 30s -T 16 -c 64 -w 10k -S 1s",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average OPS of SET and GET over virtio-net between Host Linux and Guest Linux",
+            "value": "2175199",
+            "unit": "operations per second",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average OPS of SET and GET over virtio-net between Host Linux and Guest Asterinas",
+            "value": "2871521",
+            "unit": "operations per second",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261224-050005"
       }
     ]
   }
