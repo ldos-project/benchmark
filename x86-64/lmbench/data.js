@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798359846860,
+  "lastUpdate": 1798359847457,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "mem_pagefault_lat": [
@@ -63916,44 +63916,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-21T21:34:27Z",
           "url": "https://github.com/ldos-project/asterinas/commit/aeed5593251eb91a77540dc96a9992bc16698723"
         },
-        "date": 1790051947692,
-        "tool": "customBiggerIsBetter",
-        "title": "[TCP sockets] The bandwidth (loopback, 4KB message)",
-        "description": "bw_tcp -l",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average TCP bandwidth on Linux",
-            "value": "4753.18",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average TCP bandwidth on Asterinas",
-            "value": "3681.63",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20260922-013315"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "aeed5593251eb91a77540dc96a9992bc16698723",
-          "message": "Add clean workspace function and tarball delete.",
-          "timestamp": "2026-09-21T21:34:27Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/aeed5593251eb91a77540dc96a9992bc16698723"
-        },
         "date": 1790109675591,
         "tool": "customBiggerIsBetter",
         "title": "[TCP sockets] The bandwidth (loopback, 4KB message)",
@@ -66178,6 +66140,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261226-050005"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Aanya",
+            "username": "aanyas72",
+            "email": "85363702+aanyas72@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "1b7fb0aa45f9fbaefd195165050de82cc2a331ef",
+          "message": "Add nightly upstream sync dry-run workflow (#372)",
+          "timestamp": "2026-12-21T02:16:13Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/1b7fb0aa45f9fbaefd195165050de82cc2a331ef"
+        },
+        "date": 1798359847391,
+        "tool": "customBiggerIsBetter",
+        "title": "[TCP sockets] The bandwidth (loopback, 4KB message)",
+        "description": "bw_tcp -l",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average TCP bandwidth on Linux",
+            "value": "4620.52",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average TCP bandwidth on Asterinas",
+            "value": "3514.82",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261227-050005"
       }
     ],
     "tcp_loopback_bw_64k": [
