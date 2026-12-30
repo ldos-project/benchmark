@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798634851078,
+  "lastUpdate": 1798634851735,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ramfs_benchmarks_vacuum": [
@@ -38814,44 +38814,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-23T00:23:26Z",
           "url": "https://github.com/ldos-project/asterinas/commit/ba3b1a83733df87e4c86fe408ac95478a384a002"
         },
-        "date": 1790130696546,
-        "tool": "customSmallerIsBetter",
-        "title": "[Ext2] The refill-replace result of sqlite speedtest",
-        "description": "sqlite-speed-test: Refill two 50000-row tables using REPLACE",
-        "display": false,
-        "benches": [
-          {
-            "name": "The speed of refill-replace on Linux (Ext2)",
-            "value": "5.830",
-            "unit": "second",
-            "extra": "linux_result"
-          },
-          {
-            "name": "The speed of refill-replace on Asterinas (Ext2)",
-            "value": "8.412",
-            "unit": "second",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20260923-000921"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "ba3b1a83733df87e4c86fe408ac95478a384a002",
-          "message": "Update benchmark branch",
-          "timestamp": "2026-09-23T00:23:26Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/ba3b1a83733df87e4c86fe408ac95478a384a002"
-        },
         "date": 1790151022132,
         "tool": "customSmallerIsBetter",
         "title": "[Ext2] The refill-replace result of sqlite speedtest",
@@ -41076,6 +41038,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261229-050006"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arthur Peters",
+            "username": "arthurp",
+            "email": "amp@cs.utexas.edu"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "013c6e0aee5ae6cc9a15a4786442c0669a3d421a",
+          "message": "Reinstate upstream changes accidentally dropped in #374 (#397)\n\n#374 didn't correctly merge some upstream changes, effectively rolling\nback upstream changes. In future merges, this is seen as a rollback and\nit causes a lot of conflicts.\n\nYou can see the issue by comparing:\n\nThe changes between the last merged upstream with main on the PCI\ndriver.\n```\n# git diff --stat 41948352 main -- kernel/core/comps/pci\n kernel/core/comps/pci/Cargo.toml                |   2 +-\n kernel/core/comps/pci/src/arch/arm/mod.rs       |   4 +-\n kernel/core/comps/pci/src/arch/loongarch/mod.rs |  18 +++++---\n kernel/core/comps/pci/src/arch/riscv/mod.rs     |  18 +++++---\n kernel/core/comps/pci/src/arch/x86/mod.rs       |  13 +++---\n kernel/core/comps/pci/src/bus.rs                | 173 ++++++++++++++++++++++++++++++++++++++--------------------------------------\n kernel/core/comps/pci/src/capability/mod.rs     |  30 +++++++++-----\n kernel/core/comps/pci/src/capability/msix.rs    | 257 +++++++++++++++++++++++++++++------------------------------------------------------------------------------------\n kernel/core/comps/pci/src/capability/vendor.rs  |  30 +++++++-------\n kernel/core/comps/pci/src/cfg_space.rs          |  38 +++++++++--------\n kernel/core/comps/pci/src/common_device.rs      |  39 ++++++++++++++---\n kernel/core/comps/pci/src/lib.rs                | 213 +++++++++++++++++++++++++++++++++++----------------------------------------------------------\n 12 files changed, 357 insertions(+), 478 deletions(-)\n```\n\nAnd the same code compared to the state after this clean up PR:\n\n```\n# git diff --stat 41948352 arthurp/repair-november-upstream-sync -- kernel/core/comps/pci\n kernel/core/comps/pci/Cargo.toml                |  1 +\n kernel/core/comps/pci/src/arch/arm/mod.rs       |  4 ++--\n kernel/core/comps/pci/src/arch/loongarch/mod.rs | 18 +++++++++++++-----\n kernel/core/comps/pci/src/arch/riscv/mod.rs     | 18 +++++++++++++-----\n kernel/core/comps/pci/src/arch/x86/mod.rs       | 13 +++++++------\n kernel/core/comps/pci/src/capability/msix.rs    | 19 +++++++++++++------\n kernel/core/comps/pci/src/capability/vendor.rs  |  4 ++--\n kernel/core/comps/pci/src/cfg_space.rs          | 17 +++++++++--------\n 8 files changed, 60 insertions(+), 34 deletions(-)\n```\n\nManual review will include spot checking changes by looking at diffs\nsimilar to the above to make sure things look OK. The \"diff of diffs\"\nshowing how the difference between main and upstream and this branch and\nupstream different is at:\nhttps://gist.github.com/arthurp/9e60c14cdc009314e6ea0350896d1492. The AI\nreview will be done, but may not be effective because it is designed to\nhandle normal forward moving changes.\n\n\nAI: This PR was generated by Codex.",
+          "timestamp": "2026-12-29T19:58:51Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/013c6e0aee5ae6cc9a15a4786442c0669a3d421a"
+        },
+        "date": 1798634851704,
+        "tool": "customSmallerIsBetter",
+        "title": "[Ext2] The refill-replace result of sqlite speedtest",
+        "description": "sqlite-speed-test: Refill two 50000-row tables using REPLACE",
+        "display": false,
+        "benches": [
+          {
+            "name": "The speed of refill-replace on Linux (Ext2)",
+            "value": "6.080",
+            "unit": "second",
+            "extra": "linux_result"
+          },
+          {
+            "name": "The speed of refill-replace on Asterinas (Ext2)",
+            "value": "8.894",
+            "unit": "second",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261230-050007"
       }
     ],
     "ext2_benchmarks_deletes_individual": [
