@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798634840052,
+  "lastUpdate": 1798721768276,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "cpu_lat": [
@@ -2302,44 +2302,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-24T00:44:09Z",
           "url": "https://github.com/ldos-project/asterinas/commit/7fc6e655d8b631e457a59df1a8e95320c726a203"
         },
-        "date": 1790221537383,
-        "tool": "customSmallerIsBetter",
-        "title": "[Threads] Threads performance",
-        "description": "sysbench threads",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average Execution Time per Thread on Linux",
-            "value": "9.18",
-            "unit": "ms",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average Execution Time per Thread on Asterinas",
-            "value": "3.26",
-            "unit": "ms",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20260924-011720"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "7fc6e655d8b631e457a59df1a8e95320c726a203",
-          "message": "Update cron comment",
-          "timestamp": "2026-09-24T00:44:09Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/7fc6e655d8b631e457a59df1a8e95320c726a203"
-        },
         "date": 1790235948702,
         "tool": "customSmallerIsBetter",
         "title": "[Threads] Threads performance",
@@ -4564,6 +4526,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261230-050007"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arthur Peters",
+            "username": "arthurp",
+            "email": "amp@cs.utexas.edu"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "0cbedb1cac993fc443a9a049bbd700d5147af2ae",
+          "message": "Merge upstream commits 419483529..bc0ae69c (up to 2026-12-29) (#398)\n\nMerge of [asterinas/asterinas](https://github.com/asterinas/asterinas) main (419483529..bc0ae69c).",
+          "timestamp": "2026-12-30T21:29:54Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/0cbedb1cac993fc443a9a049bbd700d5147af2ae"
+        },
+        "date": 1798721768272,
+        "tool": "customSmallerIsBetter",
+        "title": "[Threads] Threads performance",
+        "description": "sysbench threads",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average Execution Time per Thread on Linux",
+            "value": "9.24",
+            "unit": "ms",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average Execution Time per Thread on Asterinas",
+            "value": "2.45",
+            "unit": "ms",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261231-050008"
       }
     ]
   }
