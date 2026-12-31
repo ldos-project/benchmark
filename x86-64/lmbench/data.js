@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798634900650,
+  "lastUpdate": 1798721800951,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "mem_pagefault_lat": [
@@ -43378,44 +43378,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-24T00:44:09Z",
           "url": "https://github.com/ldos-project/asterinas/commit/7fc6e655d8b631e457a59df1a8e95320c726a203"
         },
-        "date": 1790221557918,
-        "tool": "customSmallerIsBetter",
-        "title": "[VFS] The cost of write (/dev/null)",
-        "description": "lat_syscall write",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average write latency on Linux",
-            "value": "0.0713",
-            "unit": "µs",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average write latency on Asterinas",
-            "value": "0.1339",
-            "unit": "µs",
-            "extra": "aster_result"
-          }
-        ],
-        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20260924-011720"
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "committer": {
-            "name": "gvipat",
-            "username": "gvipat",
-            "email": "gaurav.vipat@gmail.com"
-          },
-          "id": "7fc6e655d8b631e457a59df1a8e95320c726a203",
-          "message": "Update cron comment",
-          "timestamp": "2026-09-24T00:44:09Z",
-          "url": "https://github.com/ldos-project/asterinas/commit/7fc6e655d8b631e457a59df1a8e95320c726a203"
-        },
         "date": 1790235975916,
         "tool": "customSmallerIsBetter",
         "title": "[VFS] The cost of write (/dev/null)",
@@ -45640,6 +45602,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261230-050007"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arthur Peters",
+            "username": "arthurp",
+            "email": "amp@cs.utexas.edu"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "0cbedb1cac993fc443a9a049bbd700d5147af2ae",
+          "message": "Merge upstream commits 419483529..bc0ae69c (up to 2026-12-29) (#398)\n\nMerge of [asterinas/asterinas](https://github.com/asterinas/asterinas) main (419483529..bc0ae69c).",
+          "timestamp": "2026-12-30T21:29:54Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/0cbedb1cac993fc443a9a049bbd700d5147af2ae"
+        },
+        "date": 1798721800905,
+        "tool": "customSmallerIsBetter",
+        "title": "[VFS] The cost of write (/dev/null)",
+        "description": "lat_syscall write",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average write latency on Linux",
+            "value": "0.0734",
+            "unit": "µs",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average write latency on Asterinas",
+            "value": "0.0856",
+            "unit": "µs",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20261231-050008"
       }
     ],
     "vfs_stat_lat": [
