@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798896682743,
+  "lastUpdate": 1798896683475,
   "repoUrl": "https://github.com/ldos-project/asterinas",
   "entries": {
     "ext2_seq_write_bw": [
@@ -13510,6 +13510,44 @@ window.BENCHMARK_DATA = {
           }
         ],
         "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20270101-050005"
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arthur Peters",
+            "username": "arthurp",
+            "email": "amp@cs.utexas.edu"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "0cbedb1cac993fc443a9a049bbd700d5147af2ae",
+          "message": "Merge upstream commits 419483529..bc0ae69c (up to 2026-12-29) (#398)\n\nMerge of [asterinas/asterinas](https://github.com/asterinas/asterinas) main (419483529..bc0ae69c).",
+          "timestamp": "2026-12-30T21:29:54Z",
+          "url": "https://github.com/ldos-project/asterinas/commit/0cbedb1cac993fc443a9a049bbd700d5147af2ae"
+        },
+        "date": 1798896683471,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (buffered I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=0",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average buffered I/O file read bandwidth on Linux",
+            "value": "12251.743553",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average buffered I/O file read bandwidth on Asterinas",
+            "value": "13523.915663",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ],
+        "releaseUrl": "https://github.com/ldos-project/benchmark/releases/tag/run-20270102-050004"
       }
     ],
     "virtiofs_seq_write_bw_direct": [
